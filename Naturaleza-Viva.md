@@ -1,1 +1,0 @@
-Bienvenidos Naturaleza Viva
