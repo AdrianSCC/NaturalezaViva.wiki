@@ -1,0 +1,11 @@
+En Naturaleza Viva trabajamos con la gestión de una protectora de animales amenazados y buscamos tratar dos puntos fundamentales para esta empresa, que son: el almacenamiento centralizado y accesible de todas las fichas de los animales rescatados con los que cuenta y el control de la evolución de los animales puestos en libertad mediante el rastreo en tiempo real con la ayuda de un chip localizable que llevará el animal en cuestión.
+
+La aplicación deberá de funcionar en cualquier dispositivo móvil, con ella podremos escanear el chip del animal y recibir en tiempo real su posición, es escaneo del chip se hará mediante la tecnología QR y la utilización de la cámara del dispositivo. También contaremos con una agenda semanal donde se indicarán las liberaciones detallando la ficha del animal, como llegar al lugar de la liberación y las indicaciones necesarias para ello. También se creará un canal de comunicaciones con la protectora con la cual poder enviar y recibir mensajes y notificaciones en todo momento.
+
+Además nuestra aplicación tendrá tres métodos de acceso a la misma, siendo uno el propio del sistema de naturaleza viva y contaremos también con los sistemas de autorización de Google y Twitter.
+
+Dejando a un lado la aplicación móvil, el sistema de la protectora contará con otra aplicación en sus instalaciones con la que podremos gestionar los animales y las puestas en libertad. También podremos realizar un seguimiento del animal, el cual si está liberado nos aparecerá en un mapa en tiempo real su posición y podremos recuperar el historial de seguimiento, anotaciones o ficha del animal. Por último podremos enviar y recibir mensajes y contaremos con un histórico de nuestras acciones, donde se reflejará los animales recuperados, liberados, enfermos, etc.
+
+Con respecto a las aplicaciones, todas cumplirán con los patrones de diseño Material o iOS, además se utilizaran las tecnologías de los dispositivos como son: cámara, geolocalización y geoposicionamiento. Todos los datos se almacenarán remotamente en un servidor, el cual dispondrá de una base de datos relacional PostgreSQL.
+
+Finalmente la aplicación estará desplegada y accesible en todo momento desde las tiendas de aplicaciones, ya sea PlayStore o AppStore
