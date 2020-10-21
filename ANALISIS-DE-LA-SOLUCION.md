@@ -76,4 +76,4 @@ Se trata de la información relevante del sistema con la que vamos a trabajar
 * 	Usuario
 
 # CASOS DE USO
-![file:///Y:/1%20PROYECTO%20FINAL/Documentacion/ESCENARIOS/CASOS_DE_USO/CasosDeUsoGeneral_2.png](file:///Y:/1%20PROYECTO%20FINAL/Documentacion/ESCENARIOS/CASOS_DE_USO/CasosDeUsoGeneral_2.png)
+![](https://github.com/AdrianSCC/NaturalezaViva/blob/main/CasosDeUsoGeneral_2.png?raw=true)
