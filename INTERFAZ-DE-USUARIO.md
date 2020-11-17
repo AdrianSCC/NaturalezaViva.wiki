@@ -1,1 +1,7 @@
-[INTERFAZ DE USUARIO](https://github.com/AdrianSCC/NaturalezaViva/blob/main/INTERFAZ.pdf)
+![](https://github.com/AdrianSCC/NaturalezaViva/blob/main/documentacion_naturaleza_viva/imagenes_interfaz/Page_00001.jpg)
+![](https://github.com/AdrianSCC/NaturalezaViva/blob/main/documentacion_naturaleza_viva/imagenes_interfaz/Page_00002.jpg)
+![](https://github.com/AdrianSCC/NaturalezaViva/blob/main/documentacion_naturaleza_viva/imagenes_interfaz/Page_00002.jpg)
+![](https://github.com/AdrianSCC/NaturalezaViva/blob/main/documentacion_naturaleza_viva/imagenes_interfaz/Page_00002.jpg)
+![](https://github.com/AdrianSCC/NaturalezaViva/blob/main/documentacion_naturaleza_viva/imagenes_interfaz/Page_00002.jpg)
+![](https://github.com/AdrianSCC/NaturalezaViva/blob/main/documentacion_naturaleza_viva/imagenes_interfaz/Page_00002.jpg)
+![](https://github.com/AdrianSCC/NaturalezaViva/blob/main/documentacion_naturaleza_viva/imagenes_interfaz/Page_00002.jpg)
