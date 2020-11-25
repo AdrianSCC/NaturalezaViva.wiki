@@ -1,0 +1,8 @@
+![](https://github.com/AdrianSCC/NaturalezaViva/blob/main/documentacion_naturaleza_viva/imagenes_diagramas_de_clases/Diagrama%20de%20clases%20y%20de%20persistencia%20de%20datos_page-0001.jpg?raw=true)
+![](https://github.com/AdrianSCC/NaturalezaViva/blob/main/documentacion_naturaleza_viva/imagenes_diagramas_de_clases/Diagrama%20de%20clases%20y%20de%20persistencia%20de%20datos_page-0002.jpg?raw=true)
+![](https://github.com/AdrianSCC/NaturalezaViva/blob/main/documentacion_naturaleza_viva/imagenes_diagramas_de_clases/Diagrama%20de%20clases%20y%20de%20persistencia%20de%20datos_page-0003.jpg?raw=true)
+![](https://github.com/AdrianSCC/NaturalezaViva/blob/main/documentacion_naturaleza_viva/imagenes_diagramas_de_clases/Diagrama%20de%20clases%20y%20de%20persistencia%20de%20datos_page-0004.jpg?raw=true)
+![](https://github.com/AdrianSCC/NaturalezaViva/blob/main/documentacion_naturaleza_viva/imagenes_diagramas_de_clases/Diagrama%20de%20clases%20y%20de%20persistencia%20de%20datos_page-0005.jpg?raw=true)
+![](https://github.com/AdrianSCC/NaturalezaViva/blob/main/documentacion_naturaleza_viva/imagenes_diagramas_de_clases/Diagrama%20de%20clases%20y%20de%20persistencia%20de%20datos_page-0006.jpg?raw=true)
+![](https://github.com/AdrianSCC/NaturalezaViva/blob/main/documentacion_naturaleza_viva/imagenes_diagramas_de_clases/Diagrama%20de%20clases%20y%20de%20persistencia%20de%20datos_page-0007.jpg?raw=true)
+![](https://github.com/AdrianSCC/NaturalezaViva/blob/main/documentacion_naturaleza_viva/imagenes_diagramas_de_clases/Diagrama%20de%20clases%20y%20de%20persistencia%20de%20datos_page-0008.jpg?raw=true)
