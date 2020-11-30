@@ -1,0 +1,5 @@
+![](https://github.com/AdrianSCC/NaturalezaViva/blob/main/documentacion_naturaleza_viva/imagenes_analisis_tecnologico/ANALISIS%20TECNOLOGICO_page-0001.jpg?raw=true)
+![](https://github.com/AdrianSCC/NaturalezaViva/blob/main/documentacion_naturaleza_viva/imagenes_analisis_tecnologico/ANALISIS%20TECNOLOGICO_page-0002.jpg?raw=true)
+![](https://github.com/AdrianSCC/NaturalezaViva/blob/main/documentacion_naturaleza_viva/imagenes_analisis_tecnologico/ANALISIS%20TECNOLOGICO_page-0003.jpg?raw=true)
+![](https://github.com/AdrianSCC/NaturalezaViva/blob/main/documentacion_naturaleza_viva/imagenes_analisis_tecnologico/ANALISIS%20TECNOLOGICO_page-0004.jpg?raw=true)
+![](https://github.com/AdrianSCC/NaturalezaViva/blob/main/documentacion_naturaleza_viva/imagenes_analisis_tecnologico/ANALISIS%20TECNOLOGICO_page-0005.jpg?raw=true)
