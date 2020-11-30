@@ -1,0 +1,3 @@
+![](https://github.com/AdrianSCC/NaturalezaViva/blob/main/documentacion_naturaleza_viva/imagenes_artitectura/ARQUITECTURA_pages-to-jpg-0001.jpg?raw=true)
+![](https://github.com/AdrianSCC/NaturalezaViva/blob/main/documentacion_naturaleza_viva/imagenes_artitectura/ARQUITECTURA_pages-to-jpg-0002.jpg?raw=true)
+![](https://github.com/AdrianSCC/NaturalezaViva/blob/main/documentacion_naturaleza_viva/imagenes_artitectura/ARQUITECTURA_pages-to-jpg-0003.jpg?raw=true)
